@@ -11,7 +11,8 @@ CREATE TABLE `sales` (
 	`id` integer PRIMARY KEY AUTOINCREMENT NOT NULL,
 	`product_id` integer NOT NULL,
 	`quantity` integer NOT NULL,
-	`sales_date` real DEFAULT CURRENT_TIMESTAMP,
+	`total_amount` real NOT NULL,
+	`sales_date` text DEFAULT CURRENT_TIMESTAMP,
 	`customer_name` text NOT NULL,
 	`region` text NOT NULL,
 	FOREIGN KEY (`product_id`) REFERENCES `products`(`id`) ON UPDATE no action ON DELETE no action

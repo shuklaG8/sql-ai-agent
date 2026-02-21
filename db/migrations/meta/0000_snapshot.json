@@ -1,7 +1,7 @@
 {
   "version": "6",
   "dialect": "sqlite",
-  "id": "b604448c-d7c9-4ff6-816c-18ae6e26033a",
+  "id": "f22bb2f6-70cc-4221-b37e-64531206fd70",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "tables": {
     "products": {
@@ -82,9 +82,16 @@
           "notNull": true,
           "autoincrement": false
         },
+        "total_amount": {
+          "name": "total_amount",
+          "type": "real",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
         "sales_date": {
           "name": "sales_date",
-          "type": "real",
+          "type": "text",
           "primaryKey": false,
           "notNull": false,
           "autoincrement": false,
